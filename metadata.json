@@ -1,0 +1,6 @@
+{
+  "name": "Kiara Vet Care",
+  "description": "A modern veterinary care application for managing your pets' health, grooming, and medical records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
